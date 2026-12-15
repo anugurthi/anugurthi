@@ -4,8 +4,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/anugurthi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B5CAD?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://www.applyirishjobs.com/"><img src="https://img.shields.io/badge/Website-ApplyIrishJobs-1F6FD1?style=for-the-badge" alt="ApplyIrishJobs.com" /></a>
-  <a href="mailto:letscollabwithkiran@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0A3D73?style=for-the-badge" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;to=letscollabwithkiran%40gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0A3D73?style=for-the-badge" alt="Email" /></a>
 </p>
 
 <img src="assets/motto.svg" width="100%" alt="Motto: Automate the toil. Keep the judgement." />
