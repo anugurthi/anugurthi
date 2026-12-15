@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Personal project: ApplyIrishJobs.com, find Irish employers that sponsor work permits" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081B3A"/><stop offset="1" stop-color="#0B4A8F"/></linearGradient></defs>
+<rect width="1200" height="200" rx="20" fill="url(#bg)"/>
+<text x="50" y="62" font-size="18" fill="#6CB8FF" font-weight="700" text-anchor="start" >PERSONAL PROJECT</text>
+<text x="50" y="118" font-size="46" fill="#FFFFFF" font-weight="700" text-anchor="start" >ApplyIrishJobs.com</text>
+<text x="50" y="162" font-size="24" fill="#C7DDF5" font-weight="400" text-anchor="start" >Find Irish employers that sponsor work permits.</text>
+<rect x="930" y="80" width="220" height="60" rx="30" fill="#2F81D6"/>
+<text x="1040" y="119" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle" >Visit site →</text>
+</svg>

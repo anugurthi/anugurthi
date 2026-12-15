@@ -1,0 +1,30 @@
+name: Owl streak
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  owl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the owl
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/owl_streak.py assets/owl-streak.svg
+      - name: Commit if the card changed
+        run: |
+          git diff --quiet -- assets/owl-streak.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update owl streak" assets/owl-streak.svg
+          git pull --rebase
+          git push

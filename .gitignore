@@ -1,0 +1,4 @@
+# keep resumes (phone number, etc.) out of the public repo
+*.pdf
+.DS_Store
+__pycache__/

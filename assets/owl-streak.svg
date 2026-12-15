@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-label="Contribution streak: waiting for the first workflow run." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="1200" height="270" rx="20" fill="#081B3A"/>
+<path d="M82 62L92 20L128 52ZM198 62L188 20L152 52Z" fill="#2F81D6"/>
+<ellipse cx="140" cy="142" rx="84" ry="100" fill="#2F81D6"/>
+<ellipse cx="140" cy="182" rx="50" ry="54" fill="#BFE0FF"/>
+<path d="M62 130q-26 66 22 90q-8-48-4-86ZM218 130q26 66-22 90q8-48 4-86Z" fill="#1F63AD"/>
+<circle cx="112" cy="112" r="30" fill="#FFFFFF"/><circle cx="168" cy="112" r="30" fill="#FFFFFF"/>
+<g fill="#081B3A"><circle cx="112" cy="112" r="13"/><circle cx="168" cy="112" r="13"/></g>
+<path d="M128 138h24l-12 20Z" fill="#FFB84D"/>
+<path d="M106 240l8-12 8 12M158 240l8-12 8 12" stroke="#FFB84D" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="290" y="72" font-size="28" font-weight="700" fill="#FFFFFF">On-call owl</text>
+<text x="290" y="160" font-size="76" font-weight="700" fill="#6CB8FF">–<tspan font-size="30" fill="#FFFFFF"> day streak</tspan></text>
+<text x="290" y="205" font-size="22" fill="#C7DDF5">The streak appears after the first workflow run.</text>
+<text x="290" y="238" font-size="20" fill="#9FB8D9">Updated daily by GitHub Actions</text>
+</svg>

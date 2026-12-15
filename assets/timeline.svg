@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Career: Proarch 2016, Navayuga 2017, EPAM 2018, Sunera 2019, then Verizon Connect from 2019: DevOps Engineer, Senior DevOps Engineer, Lead DevOps Engineer" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081B3A"/><stop offset="1" stop-color="#0B4A8F"/></linearGradient></defs>
+<rect width="1200" height="310" rx="20" fill="url(#bg)"/>
+<text x="40" y="52" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="start" >Release history</text>
+<path d="M60 150H1150" stroke="#4DA3FF" stroke-width="4"/>
+<circle cx="110" cy="150" r="13" fill="#081B3A" stroke="#6CB8FF" stroke-width="4"/>
+<text x="110" y="116" font-size="22" fill="#6CB8FF" font-weight="700" text-anchor="middle" >v1.0</text>
+<text x="110" y="196" font-size="21" fill="#FFFFFF" font-weight="600" text-anchor="middle" >Proarch IT</text>
+<text x="110" y="224" font-size="18" fill="#C7DDF5" font-weight="400" text-anchor="middle" >Software Eng.</text>
+<text x="110" y="252" font-size="18" fill="#9FB8D9" font-weight="400" text-anchor="middle" >2016</text>
+<circle cx="280" cy="150" r="13" fill="#081B3A" stroke="#6CB8FF" stroke-width="4"/>
+<text x="280" y="116" font-size="22" fill="#6CB8FF" font-weight="700" text-anchor="middle" >v2.0</text>
+<text x="280" y="196" font-size="21" fill="#FFFFFF" font-weight="600" text-anchor="middle" >Navayuga</text>
+<text x="280" y="224" font-size="18" fill="#C7DDF5" font-weight="400" text-anchor="middle" >DevOps Eng.</text>
+<text x="280" y="252" font-size="18" fill="#9FB8D9" font-weight="400" text-anchor="middle" >2017</text>
+<circle cx="450" cy="150" r="13" fill="#081B3A" stroke="#6CB8FF" stroke-width="4"/>
+<text x="450" y="116" font-size="22" fill="#6CB8FF" font-weight="700" text-anchor="middle" >v3.0</text>
+<text x="450" y="196" font-size="21" fill="#FFFFFF" font-weight="600" text-anchor="middle" >EPAM</text>
+<text x="450" y="224" font-size="18" fill="#C7DDF5" font-weight="400" text-anchor="middle" >Systems Eng.</text>
+<text x="450" y="252" font-size="18" fill="#9FB8D9" font-weight="400" text-anchor="middle" >2018</text>
+<circle cx="620" cy="150" r="13" fill="#081B3A" stroke="#6CB8FF" stroke-width="4"/>
+<text x="620" y="116" font-size="22" fill="#6CB8FF" font-weight="700" text-anchor="middle" >v4.0</text>
+<text x="620" y="196" font-size="21" fill="#FFFFFF" font-weight="600" text-anchor="middle" >Sunera</text>
+<text x="620" y="224" font-size="18" fill="#C7DDF5" font-weight="400" text-anchor="middle" >Senior DevOps</text>
+<text x="620" y="252" font-size="18" fill="#9FB8D9" font-weight="400" text-anchor="middle" >2019</text>
+<rect x="730" y="80" width="440" height="200" rx="16" fill="#0A2A55" stroke="#6CB8FF" stroke-width="2"/>
+<text x="950" y="114" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="middle" >v5.x · Verizon Connect · 2019 to now</text>
+<path d="M790 170H1110" stroke="#4DA3FF" stroke-width="4"/>
+<circle cx="790" cy="170" r="13" fill="#0A2A55" stroke="#6CB8FF" stroke-width="4"/>
+<text x="790" y="150" font-size="18" fill="#6CB8FF" font-weight="700" text-anchor="middle" >5.0</text>
+<text x="790" y="214" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle" >DevOps</text>
+<text x="790" y="240" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle" >Engineer</text>
+<circle cx="950" cy="170" r="13" fill="#0A2A55" stroke="#6CB8FF" stroke-width="4"/>
+<text x="950" y="150" font-size="18" fill="#6CB8FF" font-weight="700" text-anchor="middle" >5.1</text>
+<text x="950" y="214" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle" >Senior</text>
+<text x="950" y="240" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle" >DevOps</text>
+<circle cx="1110" cy="170" r="13" fill="#6CB8FF" stroke="#6CB8FF" stroke-width="4"/>
+<text x="1110" y="150" font-size="18" fill="#6CB8FF" font-weight="700" text-anchor="middle" >5.2</text>
+<text x="1110" y="214" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle" >Lead</text>
+<text x="1110" y="240" font-size="20" fill="#FFFFFF" font-weight="600" text-anchor="middle" >DevOps</text>
+</svg>
